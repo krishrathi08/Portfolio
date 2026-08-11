@@ -1,5 +1,3 @@
-import React, { Children } from 'react'
-import PropTypes from 'prop-types'
 
 const WindowScreen = ({ children, containerClassName }) => {
     return (

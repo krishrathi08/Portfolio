@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import { useEffect } from 'react'
 import { useSpring, animated as anim } from '@react-spring/web'
 
 const fast = { tension: 1200, friction: 40 }

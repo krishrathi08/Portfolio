@@ -1,5 +1,3 @@
-import React from 'react'
-import PropTypes from 'prop-types'
 import WindowScreen from '../../components/WindowScreen'
 import HoverImage from '../../components/HoverImage'
 import ViewsTitle from '../../components/ViewsTitle';

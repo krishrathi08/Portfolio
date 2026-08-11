@@ -6,7 +6,6 @@ import { ParallaxProvider } from "react-scroll-parallax"
 import Contact from "./views/Contact"
 import FullPageScroll from "./components/FullPageScroll"
 import Header from "./components/Header"
-// Removed MapsContribution
 import MySelf from "./views/MySelf"
 import Outer from "./views/Outer"
 import Projects from "./views/Projects"

@@ -1,6 +1,5 @@
 
 
-import React from 'react'
 import GitHub from '../SVGs/GitHub'
 import Instagram from '../SVGs/Instagram'
 import LinkedIn from '../SVGs/LinkedIn'

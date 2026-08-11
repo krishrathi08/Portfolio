@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 const PreLoader = () => {
     const [loader, handleLoader] = useState(true);

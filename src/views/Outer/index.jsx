@@ -1,7 +1,5 @@
-import React from 'react'
 import Gooery from '../../components/GooeryAnimation'
 import DecryptText from '../../components/DecryptText'
-import PropTypes from 'prop-types'
 
 
 const Outer = ({ data: {
