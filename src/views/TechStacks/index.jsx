@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import ViewsTitle from '../../components/ViewsTitle';
 import { Parallax } from 'react-scroll-parallax'
 
@@ -34,6 +34,14 @@ const TechStrip = ({ category, items, index }) => {
     const [endScroll, setEndScroll] = useState(0)
     
     useEffect(() => {
+        const setPositions = () => {
+            const innerHeight = window.innerHeight;
+            const currentRef = parallaxRef?.current;
+            if (!currentRef) return;
+            const startPosition = currentRef.getBoundingClientRect().top + window.scrollY + 100;
+            setStartScroll(startPosition - innerHeight)
+            setEndScroll(startPosition + innerHeight)
+        }
         const handleScroll = () => {
             setPositions();
             window.removeEventListener("scroll", handleScroll);
@@ -49,15 +57,6 @@ const TechStrip = ({ category, items, index }) => {
         };
     }, [])
     
-    const setPositions = () => {
-        const innerHeight = window.innerHeight;
-        const currentRef = parallaxRef?.current;
-        if (!currentRef) return;
-        const startPosition = currentRef.getBoundingClientRect().top + window.scrollY + 100;
-        setStartScroll(startPosition - innerHeight)
-        setEndScroll(startPosition + innerHeight)
-    }
-
     const { translateX, alignSelf, rotate, theme } = getAnimationData({ index })
     
     return (

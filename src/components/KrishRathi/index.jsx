@@ -33,24 +33,19 @@ const SvgWrapper = ({ SVG, className, ...rest }) => (
   </div>
 );
 
-export default function KrishRathi({ }) {
+export default function KrishRathi() {
   const ref = useRef();
   const [mount, handleMount] = useState(false);
   
   useEffect(() => {
+    const handleScroll = () => {
+      const rect = ref.current?.getBoundingClientRect();
+      handleMount(rect?.top < window.innerHeight / 2);
+    };
     window.addEventListener("scroll", handleScroll);
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  const isInViewport = () => {
-    const rect = ref?.current?.getBoundingClientRect();
-    return (rect?.top < window.innerHeight / 2);
-  };
-
-  const handleScroll = () => {
-    handleMount(isInViewport());
-  };
 
   return (
     <div ref={ref} className={`mk-krish-rathi ${mount ? 'mk-krish-rathi-visible' : ''}`}>

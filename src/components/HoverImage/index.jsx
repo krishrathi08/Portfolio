@@ -1,5 +1,3 @@
-import React from 'react'
-import PropTypes from 'prop-types'
 
 
 const HoverImage = ({ parentClassName, imageClassName, filterClassName, borderClassName, showFilter, showBorder, src }) => {
@@ -11,7 +9,6 @@ const HoverImage = ({ parentClassName, imageClassName, filterClassName, borderCl
             {showFilter && (
                 <div className={`mk-hover-image-filter ${filterClassName}`} />
             )}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
                 alt={src}
                 className={`mk-hover-profile ${imageClassName}`}
