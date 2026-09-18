@@ -2,36 +2,74 @@ const projects = {
     heading: `Things I've Worked on`,
     list: [
         {
-            image: '/assets/projects/meditation_mind.png',
+            image: '/assets/projects/ledger_bank.png',
             label: 'Featured Project',
-            title: 'Meditation Mind – Mindfulness & Wellness App',
-            bgColor: '#9FD6C5',
-            accentColor: '#004D40',
+            title: 'Ledger Bank – Digital Transaction Console',
+            bgColor: '#C3B1FF',
+            accentColor: '#7b60f4',
             imageFit: 'cover',
             imagePosition: 'center',
-            description: 'Meditation Mind is a modern, premium Android mindfulness and wellness application designed to help users achieve mental clarity, track health metrics, and stream soothing relaxation tracks. Built with modern Android development practices, the application features an elegant declarative UI, offline-first capabilities, secure biometric logs, and custom wellness tracking modules.',
-            whatItDoes: 'The mission of Meditation Mind is to make mental wellness and daily reflection accessible and structured. The app offers a seamless high-fidelity audio experience, visual streak tracking via custom wellness calendars, and personal log security, enabling users to build sustainable mindfulness habits.',
+            description: 'Ledger Bank is a high-polish, full-stack digital banking workspace designed to manage retail accounts, manual transfers, automated payment schedules, and administrative controls. The application combines a premium, glassmorphic cybersecurity-themed dashboard with deep transactional audit trails and advanced verification layers, making everyday financial operations highly secure, visible, and responsive.',
+            whatItDoes: 'The mission of Ledger Bank is to secure and simplify digital wealth management by providing users with reliable transaction execution, real-time risk monitoring, and automated recurring payment rails. By leveraging a double-entry ledger database architecture, real-time email verification codes, and robust security middleware, Ledger Bank keeps balances consistent, protects sensitive endpoints, and gives users a polished experience.',
             features: [
-                'Seamless audio streaming powered by Media3 ExoPlayer for focus and relaxation tracks.',
-                'Custom Wellness Calendars tracking daily meditation streaks and reflection logs.',
-                'Integrated Period & Cycle tracking for holistic health and wellness monitoring.',
-                'Secure biometric and PIN authentication layers protecting sensitive personal tracking data.',
-                'Dynamic daily reminders scheduled via background WorkManager and AlarmManager.',
-                'Elegant premium dark mode dashboard featuring smooth carousel micro-animations.'
+                'Double-entry ledger model: every transfer writes matching debit and credit entries.',
+                'Glassmorphic dashboard with smooth, animated transitions.',
+                '6-Digit Email OTP Verification securing manual transfer operations.',
+                'Collapsible Timeline Audit Filters searching history by date and amount ranges.',
+                'Dynamic PDF Passbook Generator streaming custom styled bank statements on-the-fly.',
+                'Automated Recurring Payments managing scheduled weekly/monthly transaction queues.',
+                'Brute-Force Rate Limiting Middleware shielding critical auth and payment endpoints.',
+                'Role-Based Onboarding Dashboard separating Customer, Admin, and Operator panels.'
             ],
             techs: [
-                'Kotlin',
-                'Jetpack Compose',
-                'Mavericks (MvRx)',
-                'Room DB',
-                'Media3 ExoPlayer',
-                'WorkManager & AlarmManager',
-                'Firebase Core & Auth',
-                'Retrofit & OkHttp',
-                'Coil'
+                'React.js',
+                'Node.js',
+                'Express.js',
+                'MongoDB Atlas',
+                'Mongoose',
+                'Vanilla CSS',
+                'Nodemailer',
+                'PDFKit',
+                'Google OAuth',
+                'Vite',
+                'Render',
+                'Vercel'
             ],
-            link: 'https://github.com/krishrathi08/Meditation-Mind',
-            whyItMatters: 'Meditation Mind solves the fragmentation in personal wellness apps by merging clinical-grade streak tracking, high-performance offline media playback, and hardware-secured log privacy into a single, beautiful mobile dashboard. By utilizing modern state-management and declarative layouts, it delivers an extremely responsive, distraction-free user experience.'
+            link: 'https://github.com/krishrathi08/Bank_Transaction_System',
+            whyItMatters: 'Ledger Bank addresses the visibility and trust gaps of standard personal finance platforms. By packing database-enforced double-entry safety, visual history audit filters, and multi-factor transaction authorization into an engaging desktop dashboard, it makes managing personal money movement secure, transparent, and accessible.'
+        },
+        {
+            image: '/assets/projects/loan_app.svg',
+            label: 'Featured Project',
+            title: 'CreditSea – Loan Application App',
+            bgColor: '#99F6E4',
+            accentColor: '#0F766E',
+            imageFit: 'cover',
+            imagePosition: 'center',
+            description: 'CreditSea is a Flutter loan-application demo backed by an Express REST API and MongoDB. Users verify a phone number, set up a password, complete a profile, check eligibility, submit an application, follow its status and try a simulated EMI repayment. It is a demo: no real loans or payments are processed.',
+            whatItDoes: 'The app walks a user through the full loan journey: phone OTP and password sign-in, profile completion, a loan calculator (₹5,000 to ₹5,00,000 over 3 to 36 months), rule-based eligibility checks, application tracking with status history, and simulated disbursal and repayment.',
+            features: [
+                'Phone OTP registration plus password sign-in with JWT-authenticated API calls.',
+                'Passwords stored as salted scrypt hashes; rate limiting on the API.',
+                'Loan calculator with EMI estimate and rule-based eligibility checks.',
+                'Application list and detail view with status history.',
+                'Simulated disbursal and EMI repayment flow.',
+                'Optional MSG91 SMS OTP and Firebase Cloud Messaging integrations.'
+            ],
+            techs: [
+                'Flutter',
+                'Dart',
+                'GetX',
+                'Node.js',
+                'Express.js',
+                'MongoDB',
+                'Mongoose',
+                'JWT',
+                'MSG91',
+                'Render'
+            ],
+            link: 'https://github.com/krishrathi08/Loan_App_CreditSea',
+            whyItMatters: 'CreditSea shows an end-to-end mobile and backend product: authentication, validation rules, a state-driven application workflow and a deployed API, with the demo limits stated openly.'
         },
         {
             image: '/assets/projects/gooddeed.png',
@@ -102,41 +140,35 @@ const projects = {
             whyItMatters: 'Vaidya addresses the fragmentation of personal healthcare management. By packing critical clinical tracking tools, smart AI guidance, and one-tap emergency services into an elderly-friendly interface, it makes managing personal health accessible to everyone.'
         },
         {
-            image: '/assets/projects/ledger_bank.png',
-            label: 'Featured Project',
-            title: 'Ledger Bank – Digital Transaction Console',
-            bgColor: '#C3B1FF',
-            accentColor: '#7b60f4',
+            image: '/assets/projects/meditation_mind.png',
+            label: 'Open-Source Fork',
+            title: 'Meditation Mind – Fork & Documentation',
+            bgColor: '#9FD6C5',
+            accentColor: '#004D40',
             imageFit: 'cover',
             imagePosition: 'center',
-            description: 'Ledger Bank is a high-polish, full-stack digital banking workspace designed to manage retail accounts, manual transfers, automated payment schedules, and administrative controls. The application combines a premium, glassmorphic cybersecurity-themed dashboard with deep transactional audit trails and advanced verification layers, making everyday financial operations highly secure, visible, and responsive.',
-            whatItDoes: 'The mission of Ledger Bank is to secure and simplify digital wealth management by providing users with reliable transaction execution, real-time risk monitoring, and automated recurring payment rails. By leveraging a double-entry ledger database architecture, real-time email verification codes, and robust security middleware, Ledger Bank ensures absolute financial integrity, threat mitigation, and a premium user experience.',
+            description: 'A fork of the open-source Meditation Mind Android app (MIT licence, originally by anand2026), a mindfulness and wellness app with audio streaming, wellness calendars and PIN/biometric protected logs. My contribution is documentation and KDoc comments across the codebase while studying its architecture.',
+            whatItDoes: 'The upstream app streams relaxation tracks, tracks meditation streaks on a wellness calendar, schedules reminders and protects personal logs behind PIN or biometric authentication. I forked it to study a modern Compose and Mavericks codebase and to improve its documentation.',
             features: [
-                'Double-Entry Ledger Database ensuring 100% financial transaction write accuracy.',
-                'Glassmorphic Cyber-HUD Dashboard running at a hardware-accelerated 60 FPS.',
-                '6-Digit Email OTP Verification securing manual transfer operations.',
-                'Collapsible Timeline Audit Filters searching history by date and amount ranges.',
-                'Dynamic PDF Passbook Generator streaming custom styled bank statements on-the-fly.',
-                'Automated Recurring Payments managing scheduled weekly/monthly transaction queues.',
-                'Brute-Force Rate Limiting Middleware shielding critical auth and payment endpoints.',
-                'Role-Based Onboarding Dashboard separating Customer, Admin, and Operator panels.'
+                'Audio streaming with Media3 ExoPlayer.',
+                'Wellness calendar with streak tracking.',
+                'PIN and biometric protection for personal logs.',
+                'Scheduled reminders using WorkManager and AlarmManager.',
+                'My work: KDoc and README documentation of the existing code.'
             ],
             techs: [
-                'React.js',
-                'Node.js',
-                'Express.js',
-                'MongoDB Atlas',
-                'Mongoose',
-                'Vanilla CSS',
-                'Nodemailer',
-                'PDFKit',
-                'Google OAuth',
-                'Vite',
-                'Render',
-                'Vercel'
+                'Kotlin',
+                'Jetpack Compose',
+                'Mavericks (MvRx)',
+                'Room DB',
+                'Media3 ExoPlayer',
+                'WorkManager & AlarmManager',
+                'Firebase Core & Auth',
+                'Retrofit & OkHttp',
+                'Coil'
             ],
-            link: 'https://github.com/krishrathi08/Bank_Transaction_System',
-            whyItMatters: 'Ledger Bank addresses the visibility and trust gaps of standard personal finance platforms. By packing database-enforced double-entry safety, visual history audit filters, and multi-factor transaction authorization into an engaging desktop dashboard, it makes managing personal money movement secure, transparent, and accessible.'
+            link: 'https://github.com/krishrathi08/Meditation-Mind',
+            whyItMatters: 'Reading and documenting a production-style Compose codebase is a fast way to learn its architecture. Original authorship belongs to the upstream project.'
         }
     ]
 }
