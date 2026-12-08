@@ -1,5 +1,4 @@
-import React, { useEffect, useRef } from 'react'
-import PropTypes from 'prop-types'
+import { useEffect, useRef } from 'react'
 
 const colors = ['#FFE566', '#FF8AB0', '#6EF0B8', '#C3B1FF', '#4DDBFF'];
 const accents = ['#D4B200', '#D63868', '#00B878', '#8B68D4', '#00A8B8'];

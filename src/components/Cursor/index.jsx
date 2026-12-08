@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import AnimatedCursor from 'react-animated-cursor';
 
 function Cursor() {
@@ -7,14 +7,13 @@ function Cursor() {
   const [y, handleY] = useState(0)
 
   useEffect(() => {
+    const mouseMove = (e) => {
+      handleX(e.clientX)
+      handleY(e.clientY)
+    }
     window.addEventListener("mousemove", mouseMove);
-    // scrollColor()
+    return () => window.removeEventListener("mousemove", mouseMove);
   }, []);
-
-  function mouseMove(e) {
-    handleX(e.clientX)
-    handleY(e.clientY)
-  }
 
   return (
     <div

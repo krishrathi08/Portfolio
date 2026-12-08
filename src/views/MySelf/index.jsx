@@ -1,5 +1,3 @@
-import React from 'react'
-import PropTypes from 'prop-types'
 import HoverImage from '../../components/HoverImage'
 import ViewsTitle from '../../components/ViewsTitle'
 import Helm from '../../components/SVGs/Helm'
@@ -11,28 +9,9 @@ const Paragraph = ({ text }) => (
     </div>
 )
 
-const List = ({ items }) => (
-    <div className='col'>
-        {(items || []).map(item => (
-            <div data-aos="zoom-in-left" className='mk-myself-skill' key={item}>
-                {item}
-            </div>
-        ))}
-    </div>
-)
-
-const ListParent = ({ list1, list2 }) => (
-    <div className='mk-myself-list-parent row'>
-        <List items={list1} />
-        <List items={list2} />
-    </div>
-)
-
 const MySelf = ({ data: {
     heading,
-    paragraphs,
-    techList1,
-    techList2,
+    paragraphs,
     image,
 } }) => {
     const { ref } = useParallax({

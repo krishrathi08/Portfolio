@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { memo, useEffect } from 'react'
 
 const consoleMyName = () => {
     console.log(`
@@ -26,4 +26,4 @@ const WaterMark = () => {
     return <></>
 }
 
-export default React.memo(WaterMark)
+export default memo(WaterMark)

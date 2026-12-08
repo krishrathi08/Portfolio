@@ -1,4 +1,3 @@
-import React, { useState } from 'react';
 import ViewsTitle from '../../components/ViewsTitle';
 
 const TrophyIcon = () => (

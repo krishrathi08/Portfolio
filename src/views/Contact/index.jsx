@@ -1,5 +1,4 @@
-import React, { useEffect, useState } from 'react'
-import PropTypes from 'prop-types'
+import { useEffect, useState } from 'react'
 import { useParallax } from 'react-scroll-parallax';
 import Star from '../../components/SVGs/Star';
 import GitFork from '../../components/SVGs/GitFork';

@@ -1,4 +1,3 @@
-import React from 'react'
 
 const K2 = props => {
   return (
